@@ -1,7 +1,7 @@
 import React from 'react'
 import { BsDownload } from 'react-icons/bs';
 import { FaLinkedin, FaGithub, FaEnvelope } from 'react-icons/fa';
-import Profile from '../assets/Profile.jpeg';
+import Profile from '../assets/Profile.jpg';
 import CV from '../assets/CV.pdf';
 
 const Hero = () => {
@@ -14,11 +14,11 @@ const Hero = () => {
       
     
       <div className='w-full md:w-1/2 text-center md:text-left'>
-        <h3 className='text-lg md:text-2xl lg:text-4xl text-gray-200'>Hello, I'm</h3>
+        <h3 className='text-lg md:text-2xl lg:text-4xl text-gray-200'>Hi, I'm</h3>
         <h3 className='text-3xl md:text-5xl lg:text-6xl font-bold text-white'>Harikishan</h3>
-        <h3 className='text-lg md:text-3xl lg:text-4xl text-gray-300'>Frontend Developer</h3>
+        <h3 className='text-lg md:text-3xl lg:text-4xl text-gray-300'>A Full Stack Developer</h3>
         <p className='text-sm md:text-lg lg:text-xl text-gray-300 mt-3'>
-          An ambitious Electronics and Communication Engineering undergraduate with a passion for web development, problem-solving, and continuous learning.
+          Turning ideas into interactive digital experiences through clean code and creative design.
         </p>
 
         
@@ -55,7 +55,7 @@ const Hero = () => {
       </div>
 
       <div className='w-full md:w-1/2 flex justify-center md:justify-end'>
-        <img src={Profile} className='rounded-full h-[350px] w-[350px] border-4 border-purple-500 shadow-2xl' />
+        <img src={Profile} className='rounded-lg w-[500px] shadow-2xl' />
       </div>
     </div>
   );

@@ -10,8 +10,7 @@ const Navbar = () => {
     { id: 2, text: 'About', to: "about" },
     { id: 3, text: 'Skills', to: "skills" },
     { id: 4, text: 'Projects', to: "projects" },
-    { id: 5, text: 'Certificates', to: "certificates" },
-    { id: 6, text: 'Contact', to: "contact" }
+    { id: 5, text: 'Contact', to: "contact" }
   ];
 
   return (
@@ -27,7 +26,7 @@ const Navbar = () => {
         <ul className='hidden md:flex space-x-10 items-center list-none text-lg font-bold text-white'>
           {items.map(({ id, text, to }) => (
             <li key={id} className='hover:text-purple-300 duration-200 cursor-pointer'>
-              <Link to={to} smooth={true} duration={500} offset={-80}>{text}</Link>
+              <Link to={to} smooth={true} duration={500} offset={-60} spy={true} activeClass="text-purple-300 border-b-2 border-purple-300">{text}</Link>
             </li>
           ))}
         </ul>
@@ -49,8 +48,8 @@ const Navbar = () => {
       {menu && (
         <div className='md:hidden flex flex-col items-center bg-[#1E3A8A] text-white text-lg p-6 w-full shadow-lg'>
           {items.map(({ id, text, to }) => (
-            <li key={id} className='w-full text-center py-2 hover:text-purple-300 cursor-pointer'>
-              <Link to={to} smooth={true} duration={500} offset={-80} onClick={() => changeMenu(false)}>
+            <li key={id} className='w-full text-center list-none py-2 hover:text-purple-300 cursor-pointer'>
+              <Link to={to} smooth={true} duration={500} offset={-80} spy={true} onClick={() => changeMenu(false)}>
                 {text}
               </Link>
             </li>

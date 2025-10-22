@@ -5,6 +5,8 @@ import js from '../assets/js.jpg';
 import reactjs from '../assets/reactjs.png';
 import sql from '../assets/sql.png';
 import python from '../assets/python.png';
+import mongodb from '../assets/mongodb.png';
+import nodejs from '../assets/nodejsLight.svg';
 
 const Skills = () => {
   return (
@@ -15,17 +17,18 @@ const Skills = () => {
         backgroundImage: 'linear-gradient(90deg, #1E3A8A, #9333EA)', 
       }}
     >
-
       <div className="text-center text-3xl md:text-4xl font-bold pb-10">
         <span className="text-white">Technical</span> <span className="text-purple-300">Skills</span>
       </div>
 
-      <div className="grid grid-cols-2 gap-10 md:grid-cols-3 md:gap-40 px-6 md:px-16">
+      <div className="grid grid-cols-2 gap-10 md:grid-cols-4 md:gap-20 px-6 md:px-16">
         {[
           { src: html, name: 'HTML', color: 'bg-orange-500' },
           { src: css, name: 'CSS', color: 'bg-blue-500' },
           { src: js, name: 'JavaScript', color: 'bg-yellow-500' },
           { src: reactjs, name: 'ReactJS', color: 'bg-cyan-500' },
+          { src: nodejs, name: 'Node.js', color: 'bg-green-700' },
+          { src: mongodb, name: 'MongoDB', color: 'bg-green-600' },
           { src: sql, name: 'SQL', color: 'bg-green-500' },
           { src: python, name: 'Python', color: 'bg-indigo-500' }
         ].map((skill, index) => (

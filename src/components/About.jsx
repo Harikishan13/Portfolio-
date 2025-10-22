@@ -20,15 +20,16 @@ const About = () => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8, delay: 0.3 }}>
         
-        <p className='text-sm md:text-lg lg:text-xl font-serif text-gray-200 leading-relaxed tracking-wide'>
-          I’m a <span className="text-purple-300 font-bold">Front-End Developer</span> with a strong foundation in 
-          <span className="text-purple-300 font-bold"> HTML, CSS, JavaScript, Bootstrap, SQL, and React JS.</span> 
-          I’m passionate about using these skills to develop innovative web applications that are user-friendly.
-          <br /><br />
-          I’m always eager to learn more about web development and marketing. I enjoy the challenge of coding and
-          solving real-world problems. Currently, I’m looking for opportunities to join a team that values innovation
-          and shares my enthusiasm for technology.
-        </p>
+<p className='text-sm md:text-lg lg:text-xl font-serif text-gray-200 leading-relaxed tracking-wide'>
+  I’m a <span className="text-purple-300 font-bold">Front-End Developer</span> with a strong foundation in 
+  <span className="text-purple-300 font-bold"> HTML, CSS, JavaScript, Bootstrap, SQL, React JS, Node.js, and MongoDB.</span> 
+  I’m passionate about building innovative, responsive, and user-friendly web applications.
+  <br /><br />
+  I’m always eager to learn more about web development and I enjoy the challenge of coding and 
+  solving real-world problems. Currently, I’m looking for opportunities to join a team that values innovation 
+  and shares my enthusiasm for technology.
+</p>
+
       </motion.div>
     </div>
   );
